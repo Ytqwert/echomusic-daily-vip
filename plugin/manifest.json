@@ -1,0 +1,17 @@
+{
+  "id": "daily-vip-checkin",
+  "name": "每日签到助手",
+  "version": "0.2.1",
+  "description": "分别核对每日畅听领取和概念会员升级。按账号防重复，显示续期前后的到期时间。",
+  "author": "Daily VIP contributors",
+  "main": "index.js",
+  "style": "style.css",
+  "icon": "icon.svg",
+  "tags": ["签到", "VIP"],
+  "requires": {
+    "echoMusicVersion": ">=2.3.2"
+  },
+  "capabilities": {
+    "kugouApi": true
+  }
+}

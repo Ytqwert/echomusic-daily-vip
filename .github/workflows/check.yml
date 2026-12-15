@@ -1,0 +1,17 @@
+name: Check plugin
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check entry point
+        run: node --check plugin/index.js
+      - name: Run offline tests
+        run: node --test
+      - name: Build and verify archives
+        run: python3 scripts/package.py
